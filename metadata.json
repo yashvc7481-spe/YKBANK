@@ -1,0 +1,6 @@
+{
+  "name": "YKBANK",
+  "description": "A modern, secure bank account management system (YKBANK) with features for account creation, deposits, withdrawals, and transaction history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
